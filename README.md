@@ -1,6 +1,6 @@
 # TresTelasJava
 
-**Aluno:** Wesley moreira cerqueira
+**Aluno:** Riquelmy Borges Galvão
 **Turma:** G101662
 
 ## Objetivo
